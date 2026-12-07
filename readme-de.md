@@ -61,5 +61,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 ## Danksagung
 
 Diese Erweiterung enthält [Font Awesome 4.7.0](https://github.com/FortAwesome/Font-Awesome) von Dave Gandy. Danke für die schönen Icons.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
