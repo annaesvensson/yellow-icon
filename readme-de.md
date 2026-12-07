@@ -1,6 +1,6 @@
 # Icon 1.0.2
 
-Icons und Symbole. Entwickelt von Anna Svensson.
+Icons und Symbole. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 

@@ -1,6 +1,6 @@
 # Icon 1.0.2
 
-Ikoner och symboler. Utvecklad av Anna Svensson.
+Ikoner och symboler. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
